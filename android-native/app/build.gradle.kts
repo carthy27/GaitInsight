@@ -34,7 +34,7 @@ android {
             signingConfig = signingConfigs.getByName("debug")
             applicationIdSuffix = ".preview"
             versionNameSuffix = "-preview"
-            ndk { abiFilters += "arm64-v8a" }
+            ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
             matchingFallbacks += "release"
         }
     }
